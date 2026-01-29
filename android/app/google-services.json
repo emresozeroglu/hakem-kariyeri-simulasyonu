@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1080010834110",
+    "project_id": "refereesimulator-3005a",
+    "storage_bucket": "refereesimulator-3005a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080010834110:android:7f6b5c90092ffcda47deef",
+        "android_client_info": {
+          "package_name": "com.example.hakem_kariyeri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABAgAZUozuPsFhPv9DbwjoBPzSage65LA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
